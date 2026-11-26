@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+/* Navbar */
+
+.navbar {
+    min-height: 75px;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #0e6ce6 !important;
+}
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #60a5fa !important;
+}
+
+.navbar-toggler {
+    background-color: white;
+    border: 2px solid yellow;
+}
+
+/* Home */
+
+.home-section {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background-color: #f8fafc;
+    padding: 60px 0;
+}
+
+.profile-img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Common sections */
+
+.common-section {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+/* About */
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-text {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+/* Skills */
+
+.skills-section {
+    background-color: #f8fafc;
+}
+
+.skill-box {
+    background-color: white;
+    padding: 30px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    border-color: #93c5fd;
+    transform: translateY(-4px);
+}
+
+.skill-box i {
+    font-size: 55px;
+}
+
+.html-icon {
+    color: #e34f26;
+}
+
+.css-icon {
+    color: #1572b6;
+}
+
+/* Contact */
+
+.contact-text {
+    font-size: 19px;
+    color: #64748b;
+}
+
+/* Footer */
+
+.footer {
+    min-height: 80px;
+    background-color: #1e293b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 767px) {
+
+    .home-section {
+        text-align: center;
+        min-height: auto;
+        padding: 65px 0;
+    }
+
+    .home-section h1 {
+        font-size: 36px;
+    }
+
+    .profile-img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .about-text {
+        font-size: 17px;
+    }
+
+}
